@@ -1,0 +1,10 @@
+[general]
+autostart = ["noctalia"]
+show_cheatsheet = false   # Mod+Shift+Escape opens it
+
+# Restart Umbriel after changing anything here.
+[environment]
+ELECTRON_OZONE_PLATFORM_HINT = "auto"
+QT_QPA_PLATFORM = "wayland"
+QT_QPA_PLATFORMTHEME = "qt6ct"   # needs the qt6ct package
+QT_WAYLAND_DISABLE_WINDOWDECORATION = "1"

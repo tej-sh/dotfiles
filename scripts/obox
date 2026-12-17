@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+agent=${1:?usage: obox <agent> [project]}
+project=${2:-default}
+base=~/OpenSpace
+dir="$base/work/$project"
+
+mkdir -p "$base/state/$agent" "$dir" "$base/work/cache"
+
+# give every project the rules file (only if missing)
+[[ -f "$dir/AGENTS.md" ]] || cp "$base/AGENTS.template.md" "$dir/AGENTS.md"
+for f in CLAUDE.md GEMINI.md; do
+  [[ -e "$dir/$f" ]] || ln -s AGENTS.md "$dir/$f"
+done
+
+exec podman run -it --rm \
+  --security-opt=no-new-privileges \
+  -e HOME=/root \
+  -e XDG_CACHE_HOME=/cache \
+  -e npm_config_cache=/cache/npm \
+  -e npm_config_prefix=/cache/npm-global \
+  -e PATH=/cache/npm-global/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin \
+  -e GIT_AUTHOR_NAME="$agent" -e GIT_AUTHOR_EMAIL="$agent@obox" \
+  -e GIT_COMMITTER_NAME="$agent" -e GIT_COMMITTER_EMAIL="$agent@obox" \
+  -v "$base/state/$agent":/root \
+  -v "$dir":/work \
+  -v "$base/work/cache":/cache \
+  -w /work \
+  node:22 bash

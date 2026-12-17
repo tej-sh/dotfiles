@@ -1,0 +1,6 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export GRADLE_USER_HOME:/home/penguin/\x2eandroid/gradle
+SETUVAR --export XCURSOR_THEME:Bibata\x2dModern\x2dIce
+SETUVAR fish_greeting:\x1d
+SETUVAR fish_user_paths:/home/penguin/\x2elocal/bin

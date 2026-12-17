@@ -1,0 +1,59 @@
+@import "~/.config/rofi/noctalia.rasi"
+
+configuration {
+    modi: "dmenu";
+    show-icons: true;
+
+    /* Mouse hover and click selection */
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+window {
+    width: 650px;
+    background-color: @bg;
+    border: 1px solid;
+    //border-color: @fg;
+    border-radius: 3px;
+    padding: 15px;
+}
+
+mainbox {
+    background-color: transparent;
+    children: [ listview ];
+}
+
+listview {
+    background-color: transparent;
+    columns: 3;
+    lines: 2;
+    spacing: 12px;
+    cycle: false;
+    dynamic: true;
+    flow: horizontal;
+}
+
+element {
+    orientation: vertical;
+    padding: 6px;
+    border-radius: 3px;
+    background-color: @bg-alt;
+    border: 2px;
+    border-color: transparent;
+    children: [ element-icon ];
+}
+
+element selected {
+    background-color: @bg-alt;
+    border: 1.5px;
+    border-color: #696969;
+}
+
+element-icon {
+    size: 140px;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    image-scaling: "paper";
+    background-color: transparent;
+}

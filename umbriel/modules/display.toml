@@ -1,0 +1,9 @@
+# Run `umbriel outputs` to see names and modes.
+[output.eDP-1]
+focus_at_startup = true
+scale = 1.15
+# Your VM display from niri. Uncomment if you use it.
+# [output.Virtual-1]
+# mode = "2200x1190@60"
+# scale = 2.5
+# position = [0, 250]

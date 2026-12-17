@@ -1,0 +1,12 @@
+# Colors come from noctalia.toml.
+[appearance]
+prefer_no_csd = true
+border_width = 0      # niri: focus-ring off
+corner_radius = 3
+
+[appearance.blur]
+enabled = true
+radius = 3
+
+[appearance.shadow]
+enabled = true

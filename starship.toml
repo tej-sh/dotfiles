@@ -1,0 +1,17 @@
+add_newline = true
+
+format = """
+[╭─](bright-black) $directory
+[╰─▸](bright-black) """
+
+right_format = "$time"
+
+[directory]
+style = "bold white"
+format = "[$path]($style)"
+
+[time]
+disabled = false
+time_format = "%H:%M:%S"
+style = "bright-black"
+format = "[$time]($style)"

@@ -1,0 +1,42 @@
+# Umbriel extras. To turn all of this off, remove "modules/extras.toml"
+# from config.toml.
+
+[keybinds]
+# Scratchpad: a hidden area you can pop up over any workspace
+"Mod+S" = "scratchpad-toggle"
+"Mod+Shift+S" = { action = "window-toggle-scratchpad", repeat = false }
+
+# Window extras
+"Mod+P" = { action = "window-toggle-pinned", repeat = false }
+"Mod+R" = "window-cycle-primary-extent"
+"Mod+Shift+R" = "window-cycle-primary-extent-back"
+"Mod+Shift+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
+"Mod+Alt+F" = { action = "window-toggle-windowed-fullscreen", repeat = false }
+
+# Overview of all windows in a grid
+"Mod+O" = { action = "overview-toggle spread", repeat = false }
+
+# Switch this workspace between scrolling, dwindle, master and stacking
+"Mod+G" = { action = "workspace-set-layout toggle", repeat = false }
+
+# Screen zoom
+"Mod+Alt+Equal" = "zoom-in"
+"Mod+Alt+Minus" = "zoom-out"
+"Mod+Alt+0" = "zoom-reset"
+
+# Optional: darken unfocused windows
+# [animation.dim_unfocused]
+# dim = 0.2
+
+# Optional: open the overview from the top-left corner
+# [hot_corners.top_left]
+# enabled = true
+# delay_ms = 500
+# action = "overview-open"
+
+# Optional: animated border. Needs border_width = 2 in appearance.toml.
+# Move the [include] block and [effects] out of comments together.
+# [include]
+# files = ["/usr/share/umbriel/effects/border/pulse/effect.toml"]
+# [effects]
+# border = "pulse"
