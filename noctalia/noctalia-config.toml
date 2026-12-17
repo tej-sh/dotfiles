@@ -1,0 +1,282 @@
+[audio]
+enable_sounds = false
+
+[bar.default]
+capsule_border_width = 2.0
+capsule_opacity = 0.5999999865889549
+capsule_padding = 7.0
+capsule_radius = 0
+center = [ "bar", "clock" ]
+compositor_blur = false
+concave_edge_corners = false
+end = [ "group:g1" ]
+font_family = "JetBrainsMono Nerd Font Propo"
+font_scale = 0.899999987334013
+font_weight = 600
+margin_ends = 0
+margin_opposite_edge = 1
+padding = 18
+radius = 0
+radius_top_right = 1
+shadow = false
+start = [ "workspaces" ]
+thickness = 25
+
+    [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
+    border_width = 2.0
+    enabled = true
+    fill = "surface_container"
+    id = "g1"
+    members = [ "tray", "network", "notifications", "battery" ]
+    opacity = 0.5999999642372131
+    padding = 8.0
+    radius = 5.0
+    widget_spacing = 7
+
+[calendar]
+
+[control_center]
+show_avatar_border = false
+show_shortcut_labels = false
+sidebar = "full"
+sidebar_section = "full"
+width = 710
+
+    [control_center.calendar]
+    show_events_card = false
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "bluetooth"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "mic_mute"
+
+[dock]
+concave_edge_corners = false
+cross_axis_padding = 0
+icon_size = 63
+item_spacing = 7
+layer = "overlay"
+main_axis_padding = 13
+radius = 0
+reserve_space = false
+smart_auto_hide = true
+
+[lockscreen]
+blur_intensity = 0.0
+fingerprint = false
+transition = [ "disc" ]
+transition_duration = 1000
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-widget-0000000000000001" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 70.0
+    box_width = 240.0
+    cx = 835.0
+    cy = 809.0
+    output = "eDP-1"
+    placement_height = 939.0
+    placement_width = 1669.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.0
+        background_radius = 3.0
+        center_password_text = true
+        input_opacity = 0.7000000000000001
+        input_radius = 0.0
+        layout = "compact"
+        show_caps_lock = false
+        show_keyboard_layout = false
+        show_login_button = false
+        show_media = false
+        show_media_controls = true
+        show_password_reveal = false
+        show_session_buttons = false
+        show_unlock_hint = false
+        show_weather = false
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 144.0
+    box_width = 304.0
+    cx = 835.0
+    cy = 334.0
+    output = "eDP-1"
+    placement_height = 939.0
+    placement_width = 1669.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+
+[osd]
+background_opacity = 0.9999999776482582
+border_width = 0.0
+scale = 0.8500000052154064
+
+[plugin_settings."rsmendes/wallpaper-brightness"]
+brightness = 150
+panel_placement = "floating"
+panel_position = "center"
+
+[plugins]
+enabled = []
+
+[shell]
+button_borders = false
+card_borders = false
+circular_avatar = false
+corner_radius_scale = 0.20000000298023224
+date_format = "%a, %d %b"
+font_family = "Adwaita Sans"
+input_borders = false
+polkit_agent = true
+popup_borders = false
+popup_shadows = false
+show_close_buttons = false
+
+    [shell.launcher]
+    categories = false
+    layout = "simple"
+    sort_by_usage = false
+    track_usage = false
+
+    [shell.panel]
+    borders = false
+    control_center_placement = "floating"
+    control_center_position = "center"
+    session_placement = "floating"
+    session_position = "center"
+    wallpaper_placement = "floating"
+    wallpaper_position = "center"
+
+    [shell.screen_corners]
+    size = 1
+
+    [shell.session]
+    grid_columns = 1
+    show_shortcuts = false
+
+        [[shell.session.actions]]
+        action = "lock"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "1"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "logout"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "2"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "lock_and_suspend"
+        countdown_seconds = 0.0
+        enabled = false
+        shortcut = "3"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "reboot"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "3"
+        variant = "default"
+
+        [[shell.session.actions]]
+        action = "shutdown"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "4"
+        variant = "default"
+
+    [shell.shadow]
+    alpha = 0.5799999870359898
+    direction = "center"
+
+    [shell.window_switcher]
+    show_caption = false
+
+[theme]
+community_palette = "Monochrome"
+custom_palette = "monochrome-colored"
+mode = "dark"
+source = "custom"
+terminal_colors = "standard"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "kitty", "luciole", "qt", "umbriel" ]
+    community_ids = [ "ungoogled-chromium", "sable", "zapfast", "zed", "rofi" ]
+
+[wallpaper]
+directory = "/home/penguin/Pictures/Wallpapers"
+transition = [ "disc", "melt", "vortex" ]
+
+    [wallpaper.default]
+    path = "/home/penguin/Pictures/Wallpapers/antik art_45.webp"
+
+    [wallpaper.last]
+    path = "/home/penguin/Pictures/Wallpapers/antik art_45.webp"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/penguin/Pictures/Wallpapers/antik art_45.webp"
+
+[weather]
+enabled = false
+
+[widget.bar]
+font_family = "JetBrainsMono NFM ExtraBold"
+font_scale = 0.2
+type = "rsmendes/wallpaper-brightness:bar"
+
+[widget.battery]
+display_mode = "graphic"
+scale = 0.75
+show_label = false
+
+[widget.clock]
+color = "tertiary"
+font_scale = 1.01
+format = "{:%a %H:%M}"
+
+[widget.network]
+font_scale = 1.11
+show_label = false
+
+[widget.notifications]
+scale = 0.8500000000000001
+
+[widget.tray]
+drawer = true
+drawer_background_opacity = 0.48
+match_adjacent_spacing = true
+
+[widget.workspaces]
+capsule_border_width = 0.0
+pill_scale = 0.55
+show_labels = false
